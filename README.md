@@ -1,2 +1,6 @@
 # nyay-ai
-saas based application solution for all the regulations it needs
+Nyay AI
+
+Author - Jaimin Bhatt
+Welcome to Naya AI. This is a saas based project.
+
